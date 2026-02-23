@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Food Calorie ML Dashboard</title>
+  <link rel="stylesheet" href="http://localhost:5000/ui/styles.css" />
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div id="sidebar" class="sidebar">
+    <button class="toggle-btn" onclick="toggleSidebar()">☰</button>
+
+    <h2>Models</h2>
+    <ul id="modelList"></ul>
+
+    <hr />
+
+    <button onclick="showSection('predict')">🔮 Predict</button>
+    <button onclick="showSection('data')">📊 Dataset</button>
+    <button onclick="showSection('models')">📈 Model Comparison</button>
+  </div>
+
+  <!-- Main content -->
+  <div class="main">
+
+    <!-- Prediction -->
+    <section id="predict" class="section active">
+      <h1>Calorie Prediction</h1>
+
+      <label>Protein (g)</label>
+      <input id="protein" type="number" />
+
+      <label>Fat (g)</label>
+      <input id="fat" type="number" />
+
+      <label>Carbs (g)</label>
+      <input id="carbs" type="number" />
+
+      <label>Fiber (g)</label>
+      <input id="fiber" type="number" />
+
+      <button onclick="predict()">Predict</button>
+
+      <p id="result"></p>
+    </section>
+
+    <!-- Dataset Dashboard -->
+    <section id="data" class="section">
+      <h1>Dataset Dashboard</h1>
+      <img src="http://localhost:5000/dashboard/data/calories_distribution.png" />
+      <img src="http://localhost:5000/dashboard/data/macros_vs_calories.png" />
+      <img src="http://localhost:5000/dashboard/data/correlation_heatmap.png" />
+    </section>
+
+    <!-- Model Dashboard -->
+    <section id="models" class="section">
+      <h1>Model Comparison</h1>
+      <img src="http://localhost:5000/dashboard/models/model_comparison.png" />
+    </section>
+
+  </div>
+
+  <script src="http://localhost:5000/ui/app.js"></script>
+</body>
+</html>

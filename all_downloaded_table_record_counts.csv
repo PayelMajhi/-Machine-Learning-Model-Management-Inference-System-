@@ -1,0 +1,18 @@
+Table,Number of Records
+acquisition_sample,6111
+agricultural_acquisition,810
+food,20541
+food_attribute,2445
+food_calorie_conversion_factor,131
+food_component,3066
+food_nutrient,97985
+food_nutrient_conversion_factor,242
+food_portion,10678
+food_protein_conversion_factor,111
+food_update_log_entry,20541
+foundation_food,128
+input_food,3779
+market_acquisition,5229
+sample_food,1828
+sub_sample_food,12400
+sub_sample_result,718781
